@@ -1,0 +1,39 @@
+# Claude Code configuration
+.claude/
+
+# Project documentation (development only)
+IMPLEMENTATION_PLAN.md
+TESTING.md
+QUICKSTART.md
+PROJECT_SUMMARY.md
+DEBUGGING.md
+BUGFIX_SUMMARY.md
+
+# Store submission assets (not needed for running)
+store_assets/
+
+# Research and planning notes
+thoughts/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Editor specific
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+nul
+
+# Build artifacts
+*.zip
+*.png
